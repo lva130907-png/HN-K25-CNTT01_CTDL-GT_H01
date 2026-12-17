@@ -11,13 +11,13 @@
 
 | Hàm | Độ phức tạp thời gian (xấu nhất) | Lý do (một câu) |
 |---|---|---|
-| tim_may | O(n) | Duyệt tuần tự tối đa n máy. |
-| loc_trung | O(n²) | `not in` trên list là O(n), lặp n lần. |
-| goi_het | O(n²) | `pop(0)` dồn cả list là O(n), lặp n lần. |
+| tim_may | O(n) | Duyệt tuần tự tối đa n máy |
+| loc_trung | O(n²) | `not in` trên list là O(n), lặp n lần |
+| goi_het | O(n²) | `pop(0)` dồn cả list là O(n), lặp n lần |
 
 ## 4.2. Hàng máy chờ kiểm tra
 
-> Chấm trực tiếp trên file phonedoc/hang_doi.py. Đánh dấu `[x]` vào các mục đã làm để tự kiểm tra.
+> Chấm trực tiếp trên file phonedoc/hang_doi.py. Đánh dấu `[x]` vào các mục đã làm để tự kiểm tra
 
 - [x] enqueue
 - [x] dequeue (gồm trường hợp hàng rỗng và lấy phần tử cuối cùng)
@@ -25,14 +25,14 @@
 
 ## 4.3. Lịch bảo hành có nút Hoàn tác
 
-> Chấm trực tiếp trên file phonedoc/lich_bao_hanh.py.
+> Chấm trực tiếp trên file phonedoc/lich_bao_hanh.py
 
 - [x] huy_bao_hanh
 - [x] hoan_tac
 
 ## 4.4. Nút Làm lại
 
-> Chấm trực tiếp trên file phonedoc/lich_bao_hanh.py.
+> Chấm trực tiếp trên file phonedoc/lich_bao_hanh.py
 
 - [x] hoan_tac đẩy thao tác vào _lam_lai
 - [x] lam_lai
@@ -40,7 +40,7 @@
 
 ## 4.5. Đệ quy
 
-> Mục a và phần sửa hàm ở mục b chấm trực tiếp trên file phonedoc/de_quy.py.
+> Mục a và phần sửa hàm ở mục b chấm trực tiếp trên file phonedoc/de_quy.py
 
 ### b) Mã làm hàm la_doi_xung lỗi
 
@@ -58,4 +58,4 @@ IndexError: string index out of range
 
 ### b) Nguyên nhân
 
-Mã độ dài chẵn bị cắt dần về chuỗi rỗng "", mà điều kiện dừng chỉ xét `len(ma) == 1` nên `ma[0]` lỗi; sửa thành `len(ma) <= 1`.
+Mã độ dài chẵn bị cắt dần về chuỗi rỗng "", mà điều kiện dừng chỉ xét `len(ma) == 1` nên `ma[0]` lỗi; sửa thành `len(ma) <= 1`
